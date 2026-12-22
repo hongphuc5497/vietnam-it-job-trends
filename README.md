@@ -50,7 +50,14 @@ Hai mô hình, hai việc khác nhau:
 
 ## Chạy
 
-Cần `uv` (hoặc `pip install -r requirements.txt`):
+Cần Python >= 3.12 (xem `.python-version`). Makefile dùng `.venv`:
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/playwright install chromium
+```
+
+Sau đó chạy:
 
 ```bash
 # 1. crawl từng nguồn

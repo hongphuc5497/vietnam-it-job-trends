@@ -1,7 +1,4 @@
-requests
-beautifulsoup4
-lxml
-pandas
-openai
-playwright
-matplotlib
+beautifulsoup4>=4.15
+lxml>=6.2
+openai>=3.74
+playwright>=1.66
