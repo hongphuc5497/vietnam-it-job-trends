@@ -50,8 +50,15 @@ Hai mô hình, hai việc khác nhau:
 
 ## Chạy
 
-Cần `uv` (hoặc `pip install -r requirements.txt`):
+Cần Python 3.12+. Makefile gọi `.venv/bin/python`, nên tạo venv trước:
 
+```bash
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/playwright install chromium   # cho crawler dùng trình duyệt (vietnamworks, linkedin)
+```
+
+Sau đó chạy:
 ```bash
 # 1. crawl từng nguồn
 make crawl-itviec
