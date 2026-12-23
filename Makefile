@@ -1,4 +1,4 @@
-.PHONY: crawl-itviec crawl-topdev crawl-vietnamworks crawl-topcv crawl-linkedin dedupe details classify consolidate
+.PHONY: crawl-itviec crawl-topdev crawl-vietnamworks crawl-topcv crawl-linkedin dedupe details classify consolidate test
 
 crawl-itviec:
 	.venv/bin/python -m crawlers.itviec
@@ -32,3 +32,5 @@ extract:
 
 jev-classify:
 	.venv/bin/python step-07-extract-with-jev.py
+test:
+	.venv/bin/python -m pytest -q tests
